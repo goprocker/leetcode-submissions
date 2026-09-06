@@ -22,7 +22,10 @@ Each problem is stored in its own folder, making the repository easy to navigate
 |---:|---|:---:|:---:|
 | 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | 🟠 Medium | Java |
 | 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | 🟠 Medium | Java |
+| 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | 🟠 Medium | Java |
 | 36 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | 🟠 Medium | Java |
+| 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | 🟢 Easy | Java |
+| 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | 🟠 Medium | Java |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | 🟢 Easy | Java |
 | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | 🟠 Medium | Java |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | 🟢 Easy | Java |
@@ -30,18 +33,18 @@ Each problem is stored in its own folder, making the repository easy to navigate
 
 ## 📊 Progress
 
-**Total Problems Solved: 7**
+**Total Problems Solved: 10**
 
 | Difficulty | Solved |
 |---|---:|
-| 🟢 Easy | 2 |
-| 🟠 Medium | 5 |
+| 🟢 Easy | 3 |
+| 🟠 Medium | 7 |
 | 🔴 Hard | 0 |
-| **Total** | **7** |
+| **Total** | **10** |
 
 ## 🧠 Topics Practiced
 
-`Arrays` • `Hash Maps` • `Strings` • `Linked Lists` • `Sorting` • `Frequency Counting` • `Matrix` • `Two Pointers`
+`Arrays` • `Hash Maps` • `Hash Sets` • `Strings` • `Linked Lists` • `Sorting` • `Frequency Counting` • `Matrix` • `Two Pointers` • `Sliding Window`
 
 ## 🎯 Goal
 
@@ -59,4 +62,4 @@ The goal of this repository is to consistently improve my:
 
 > Solutions are automatically synced from LeetCode using **LeetSync**.
 
-**Keep solving. Keep improving. One problem at a time. ⚡**
+**10 problems down. Many more to go. ⚡**
